@@ -1,0 +1,22 @@
+{
+  "roster": [
+    "Sam"
+  ],
+  "timeline": [
+    {
+      "at": "10:00",
+      "text": "Alert."
+    },
+    {
+      "at": "10:30",
+      "text": "Fixed."
+    }
+  ],
+  "actions": [
+    {
+      "action": "Add a total-mismatch alert",
+      "owner": "Sam",
+      "due": "2026-04-10"
+    }
+  ]
+}
